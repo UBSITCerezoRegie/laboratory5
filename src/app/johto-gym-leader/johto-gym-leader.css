@@ -1,0 +1,5 @@
+.menu-section { text-align: center; padding: 2rem; }
+.card-grid { display: flex; justify-content: center; gap: 1rem; }
+.card { border: 1px solid #ddd; padding: 1rem; border-radius: 8px; width: 150px; }
+.icon { font-size: 3rem; }
+.price { color: green; font-weight: bold; }
