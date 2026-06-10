@@ -1,6 +1,88 @@
-.menu-section { text-align: center; padding: 2rem; }
-.card-grid { display: flex; justify-content: center; gap: 1rem; }
-.card { border: 1px solid #ddd; padding: 1rem; border-radius: 8px; width: 150px; }
-.icon { font-size: 3rem; }
-.price { color: green; font-weight: bold; }
-
+/* JOHTO THEME */
+.menu-section.johto { 
+    text-align: center; 
+    padding: 5rem 2rem; 
+    background: radial-gradient(circle at top, #1e1b4b 0%, #0f172a 100%); 
+    min-height: 100vh; 
+    font-family: 'Inter', system-ui, sans-serif;
+  } 
+  
+  .menu-section.johto h1 { 
+    font-size: 3rem; 
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 4rem; 
+    background: linear-gradient(135deg, #fbbf24 0%, #fef08a 50%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 8px rgba(251, 191, 36, 0.2));
+  } 
+  
+  .card-grid { 
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 2.5rem; 
+  } 
+  
+  /* Forces the Angular custom element to layout correctly */
+  app-leader-info {
+    display: block;
+  }
+  
+  /* Re-styled with high-contrast text selectors for Angular */
+  app-leader-info .card { 
+    background: rgba(30, 41, 59, 0.85) !important; /* Made darker & more opaque */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15); 
+    padding: 2.5rem 1.5rem; 
+    border-radius: 20px; 
+    width: 240px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4); 
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1); 
+    cursor: pointer; 
+  } 
+  
+  app-leader-info .card:hover { 
+    transform: translateY(-12px); 
+    border-color: #fbbf24;
+    background: #1e293b !important;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.6), 0 0 15px rgba(251, 191, 36, 0.3);
+  } 
+  
+  /* HIGH CONTRAST TEXT FIXES */
+  app-leader-info .card h3 { 
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0.5rem 0; 
+    color: #ffffff !important; /* Pure white text */
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  } 
+  
+  app-leader-info .card p { 
+    color: #cbd5e1 !important; /* Bright light-gray body text */
+    font-size: 0.95rem; 
+    font-weight: 500;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+  } 
+  
+  app-leader-info .icon { 
+    font-size: 4rem; 
+    margin-bottom: 1.5rem; 
+    display: inline-block;
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.3));
+  } 
+  
+  app-leader-info .price { 
+    display: inline-block; 
+    margin-top: 1.5rem; 
+    color: #0f172a; 
+    background: #fbbf24; 
+    padding: 0.5rem 1.2rem; 
+    border-radius: 8px; 
+    font-weight: 700; 
+    font-size: 0.8rem;
+    text-transform: uppercase;
+  }
