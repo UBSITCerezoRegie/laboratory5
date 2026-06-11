@@ -1,1 +1,9 @@
-<p>hoenn-gym-leader works!</p>
+<div class="menu-section">
+    <h1>Hoenn Gym Leaders</h1>
+  
+    <div class="card-grid">
+      @for (leader of gymLeaderH(); track leader.name) {
+        <app-leader-info [leader]="leader"></app-leader-info>
+      }
+    </div>
+  </div>
