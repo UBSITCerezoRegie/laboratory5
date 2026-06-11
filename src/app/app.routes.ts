@@ -7,6 +7,6 @@ export const routes: Routes = [
    {path: 'home', component: Home}, //landing page
   { path: 'kanto', component: KantoGymLeader }, // go to kanto
   { path: 'johto', component: JohtoGymLeader }, // johto
-  {path: 'hoenn', component: HoennGymLeader},
+  {path: 'hoenn', component: HoennGymLeader}, // go to hoenN!!
   { path: '', redirectTo: 'home', pathMatch:'full'} //deffault
 ];

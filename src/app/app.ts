@@ -7,7 +7,7 @@ import { Navbar } from './navbar/navbar';
   selector: 'app-root',
   imports: 
   
-  [RouterOutlet, RouterLink , Home, Navbar],
+  [RouterOutlet, Navbar],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

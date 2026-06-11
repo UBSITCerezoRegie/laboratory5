@@ -1,88 +1,117 @@
-/* JOHTO THEME */
-.menu-section.johto { 
-    text-align: center; 
-    padding: 5rem 2rem; 
-    background: radial-gradient(circle at top, #1e1b4b 0%, #0f172a 100%); 
-    min-height: 100vh; 
-    font-family: 'Inter', system-ui, sans-serif;
-  } 
-  
-  .menu-section.johto h1 { 
-    font-size: 3rem; 
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    margin-bottom: 4rem; 
-    background: linear-gradient(135deg, #fbbf24 0%, #fef08a 50%, #94a3b8 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    filter: drop-shadow(0 2px 8px rgba(251, 191, 36, 0.2));
-  } 
-  
-  .card-grid { 
-    display: flex; 
-    justify-content: center; 
-    flex-wrap: wrap; 
-    gap: 2.5rem; 
-  } 
-  
-  /* Forces the Angular custom element to layout correctly */
-  app-leader-info {
-    display: block;
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #2c3e50;
   }
   
-  /* Re-styled with high-contrast text selectors for Angular */
-  app-leader-info .card { 
-    background: rgba(30, 41, 59, 0.85) !important; /* Made darker & more opaque */
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.15); 
-    padding: 2.5rem 1.5rem; 
-    border-radius: 20px; 
-    width: 240px; 
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4); 
-    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1); 
-    cursor: pointer; 
-  } 
-  
-  app-leader-info .card:hover { 
-    transform: translateY(-12px); 
-    border-color: #fbbf24;
-    background: #1e293b !important;
-    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.6), 0 0 15px rgba(251, 191, 36, 0.3);
-  } 
-  
-  /* HIGH CONTRAST TEXT FIXES */
-  app-leader-info .card h3 { 
-    font-size: 1.4rem;
-    font-weight: 700;
-    margin: 0.5rem 0; 
-    color: #ffffff !important; /* Pure white text */
-    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
-  } 
-  
-  app-leader-info .card p { 
-    color: #cbd5e1 !important; /* Bright light-gray body text */
-    font-size: 0.95rem; 
-    font-weight: 500;
-    text-shadow: 0 1px 2px rgba(0,0,0,0.5);
-  } 
-  
-  app-leader-info .icon { 
-    font-size: 4rem; 
-    margin-bottom: 1.5rem; 
-    display: inline-block;
-    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.3));
-  } 
-  
-  app-leader-info .price { 
-    display: inline-block; 
-    margin-top: 1.5rem; 
-    color: #0f172a; 
-    background: #fbbf24; 
-    padding: 0.5rem 1.2rem; 
-    border-radius: 8px; 
-    font-weight: 700; 
-    font-size: 0.8rem;
+  h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #1e3a8a;
+    margin-bottom: 2.5rem;
+    position: relative;
     text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  /* Subtle accent line under the main title */
+  h1::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #3b82f6;
+    margin: 0.5rem auto 0 auto;
+    border-radius: 2px;
+  }
+  
+  /* Responsive Grid Layout for Cards */
+  @media (min-width: 768px) {
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    
+    h1 {
+      grid-column: 1 / -1;
+    }
+  }
+  
+  /* Gym Leader Card Styling */
+  .leader-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Card Hover Animation */
+  .leader-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Gym Leader Name */
+  .leader-card h2 {
+    font-size: 1.4rem;
+    color: #1e293b;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #f1f5f9;
+  }
+  
+  /* Details Paragraphs */
+  .leader-card p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+    color: #475569;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .leader-card p strong {
+    color: #0f172a;
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+  
+  /* Team Section Heading */
+  .leader-card h3 {
+    font-size: 1.1rem;
+    color: #1e3a8a;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+  }
+  
+  /* Pokémon Team List Layout */
+  .leader-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: auto; /* Pushes the team to the bottom if cards have uneven heights */
+  }
+  
+  /* Pokémon Team Items (Pill/Badge style) */
+  .leader-card li {
+    background-color: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+    padding: 0.35rem 0.75rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-align: center;
+    flex: 1 1 calc(50% - 0.5rem); /* Displays beautifully in two columns */
   }
