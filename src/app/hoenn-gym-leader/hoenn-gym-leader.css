@@ -16,7 +16,7 @@
     letter-spacing: 1px;
   }
   
-  /* Subtle accent line under the main title */
+
   h1::after {
     content: '';
     display: block;
@@ -26,8 +26,7 @@
     margin: 0.5rem auto 0 auto;
     border-radius: 2px;
   }
-  
-  /* Responsive Grid Layout for Cards */
+
   @media (min-width: 768px) {
     .container {
       display: grid;
@@ -40,7 +39,7 @@
     }
   }
   
-  /* Gym Leader Card Styling */
+
   .leader-card {
     background: #ffffff;
     border: 1px solid #e2e8f0;
@@ -52,13 +51,13 @@
     flex-direction: column;
   }
   
-  /* Card Hover Animation */
+
   .leader-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
   }
   
-  /* Gym Leader Name */
+
   .leader-card h2 {
     font-size: 1.4rem;
     color: #1e293b;
@@ -68,7 +67,7 @@
     border-bottom: 2px solid #f1f5f9;
   }
   
-  /* Details Paragraphs */
+
   .leader-card p {
     margin: 0.5rem 0;
     font-size: 0.95rem;
@@ -83,7 +82,7 @@
     text-transform: capitalize;
   }
   
-  /* Team Section Heading */
+
   .leader-card h3 {
     font-size: 1.1rem;
     color: #1e3a8a;
@@ -92,7 +91,7 @@
     font-weight: 600;
   }
   
-  /* Pokémon Team List Layout */
+ 
   .leader-card ul {
     list-style: none;
     padding: 0;
@@ -100,10 +99,10 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    margin-top: auto; /* Pushes the team to the bottom if cards have uneven heights */
+    margin-top: auto;
   }
   
-  /* Pokémon Team Items (Pill/Badge style) */
+
   .leader-card li {
     background-color: #f0fdf4;
     color: #166534;
@@ -113,5 +112,5 @@
     font-size: 0.85rem;
     font-weight: 500;
     text-align: center;
-    flex: 1 1 calc(50% - 0.5rem); /* Displays beautifully in two columns */
+    flex: 1 1 calc(50% - 0.5rem); 
   }
